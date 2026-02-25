@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Cielo que Te Vio Nacer — 1973</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#F7F3E8',
+                        clay: '#D4A373',
+                        ocean: '#1E3A8A',
+                        sun: '#D4AF37',
+                        leaf: '#4A5D23',
+                        ink: '#2C2A29',
+                        night: '#0B132B'
+                    },
+                    fontFamily: {
+                        mystic: ['Cinzel', 'serif'],
+                        editorial: ['Cormorant Garamond', 'serif'],
+                        body: ['Lato', 'sans-serif'],
+                        mono: ['Space Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Íconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Lato:wght@300;400&family=Space+Mono:ital@0;1&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cielo.css">
+</head>
+
+<body class="selection:bg-ocean selection:text-sand relative">
+
+    <!-- Fondo: auras, órbitas y estrellas fugaces -->
+    <div class="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden">
+        <div
+            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[150vw] h-[150vw] md:w-[80vw] md:h-[80vw] bg-ocean/5 rounded-full blur-[120px]">
+        </div>
+        <div
+            class="absolute w-[90vw] h-[90vw] md:w-[50vw] md:h-[50vw] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-clay/15 spin-very-slow">
+        </div>
+        <div
+            class="absolute w-[120vw] h-[120vw] md:w-[70vw] md:h-[70vw] top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-ocean/10 border-dashed spin-reverse-slow">
+        </div>
+        <div class="shooting-star top-[10%] right-[20%]"></div>
+        <div class="shooting-star"></div>
+        <div class="shooting-star"></div>
+    </div>
+
+    <!-- Navegación -->
+    <nav class="relative z-20 px-6 py-8 max-w-7xl mx-auto flex justify-between items-center reveal active">
+        <a href="home.html"
+            class="inline-flex items-center gap-2 text-ocean hover:text-sun transition-colors font-mystic text-sm tracking-widest uppercase group">
+            <i data-lucide="arrow-left" class="w-4 h-4 group-hover:-translate-x-1 transition-transform"></i>
+            Volver al jardín
+        </a>
+        <div class="flex items-center gap-2">
+            <span class="font-mono text-xs text-ink/50 tracking-widest hidden md:inline-block">25 · 02 · 1973</span>
+            <i data-lucide="compass" class="w-6 h-6 text-sun float-gentle"></i>
+        </div>
+    </nav>
+
+    <!-- =============================================
+         CONTENIDO PRINCIPAL
+         ============================================= -->
+    <main class="relative z-10 flex flex-col items-center justify-center min-h-[85vh] px-4 md:px-6 pb-24">
+
+        <!-- Encabezado -->
+        <div class="text-center mb-12 reveal">
+            <div class="flex items-center justify-center gap-4 mb-6 text-sun">
+                <i data-lucide="sparkle" class="w-4 h-4"></i>
+                <span class="font-mystic text-sm md:text-base tracking-[0.5em] uppercase text-ocean">25 de Febrero,
+                    1973</span>
+                <i data-lucide="sparkle" class="w-4 h-4"></i>
+            </div>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-editorial text-ink mb-4 leading-none">
+                El cielo que te <br>
+                <span class="italic text-sun drop-shadow-sm">vio nacer</span>
+            </h1>
+        </div>
+
+        <!-- Ficha astrológica -->
+        <div class="flex flex-wrap justify-center gap-4 md:gap-12 mb-16 reveal delay-100">
+            <div class="data-label">
+                <span class="font-mono text-[10px] text-ink/50 tracking-widest uppercase mb-1">Cuerpo Regente</span>
+                <span class="font-mystic text-ocean text-lg">Neptuno ♆</span>
+            </div>
+            <div class="data-label">
+                <span class="font-mono text-[10px] text-ink/50 tracking-widest uppercase mb-1">Sol en</span>
+                <span class="font-mystic text-sun text-lg">Piscis ♓</span>
+            </div>
+            <div class="data-label">
+                <span class="font-mono text-[10px] text-ink/50 tracking-widest uppercase mb-1">Elemento</span>
+                <span class="font-mystic text-ocean text-lg">Agua 🌊</span>
+            </div>
+            <div class="data-label">
+                <span class="font-mono text-[10px] text-ink/50 tracking-widest uppercase mb-1">Fase Lunar</span>
+                <span class="font-mystic text-ink text-lg">Menguante 🌘</span>
+            </div>
+        </div>
+
+        <!-- =============================================
+             ASTROLABIO
+             ============================================= -->
+        <div class="relative w-full max-w-[380px] md:max-w-[600px] aspect-square reveal-scale delay-200 mb-20">
+            <div class="astrolabe-wrapper w-full h-full flex items-center justify-center">
+
+                <!-- Anillos rotando -->
+                <div class="ring-degrees spin-reverse-slow"></div>
+                <div class="ring-solid spin-very-slow"></div>
+                <div class="ring-zodiac spin-zodiac">
+                    <span
+                        class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 text-clay text-sm bg-sand rounded-full p-1">♈</span>
+                    <span
+                        class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 text-clay text-sm bg-sand rounded-full p-1">♎</span>
+                    <span
+                        class="absolute left-0 top-1/2 -translate-x-1/2 -translate-y-1/2 text-clay text-sm bg-sand rounded-full p-1">♋</span>
+                    <span
+                        class="absolute right-0 top-1/2 translate-x-1/2 -translate-y-1/2 text-clay text-sm bg-sand rounded-full p-1">♑</span>
+                </div>
+
+                <!-- Puntos cardinales -->
+                <div class="absolute inset-0 pointer-events-none flex items-center justify-center z-20">
+                    <span
+                        class="absolute -top-3 left-1/2 -translate-x-1/2 font-mystic text-ocean text-xl font-bold bg-sand px-2">N</span>
+                    <span
+                        class="absolute -bottom-3 left-1/2 -translate-x-1/2 font-mystic text-ocean text-xl font-bold bg-sand px-2">S</span>
+                    <span
+                        class="absolute top-1/2 -left-3 -translate-y-1/2 font-mystic text-ocean text-xl font-bold bg-sand py-2">E</span>
+                    <span
+                        class="absolute top-1/2 -right-3 -translate-y-1/2 font-mystic text-ocean text-xl font-bold bg-sand py-2">O</span>
+                </div>
+
+                <!-- Marco dorado interno -->
+                <div
+                    class="absolute inset-[3.5rem] border-4 border-double border-sun/60 rounded-full z-10 pointer-events-none">
+                </div>
+
+                <!-- Cielo profundo -->
+                <div
+                    class="absolute inset-[3.8rem] rounded-full overflow-hidden shadow-[inset_0_20px_50px_rgba(0,0,0,0.8)] border border-ocean/40 bg-night">
+                    <img src="https://images.unsplash.com/photo-1464802686167-b939a6910659?q=80&w=1200&auto=format&fit=crop"
+                        alt="Galaxia" class="w-full h-full object-cover spin-very-slow opacity-80 mix-blend-screen">
+                    <div class="absolute inset-0 bg-ocean/40 mix-blend-overlay rounded-full"></div>
+                    <div class="absolute inset-0 bg-gradient-to-tr from-night via-transparent to-ocean/30 rounded-full">
+                    </div>
+
+                    <!-- Constelación SVG de Piscis -->
+                    <svg class="absolute inset-0 w-full h-full pulse-glow z-10" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="30" stroke="rgba(255,255,255,0.05)" stroke-width="0.5" fill="none" />
+                        <circle cx="50" cy="50" r="45" stroke="rgba(255,255,255,0.05)" stroke-width="0.5" fill="none" />
+                        <line x1="50" y1="0" x2="50" y2="100" stroke="rgba(255,255,255,0.05)" stroke-width="0.5" />
+                        <line x1="0" y1="50" x2="100" y2="50" stroke="rgba(255,255,255,0.05)" stroke-width="0.5" />
+                        <path d="M 25 70 L 40 55 L 50 48 L 75 35" stroke="rgba(212,175,55,0.8)" stroke-width="0.8"
+                            fill="none" stroke-dasharray="2,1" />
+                        <path d="M 75 35 L 85 20 L 90 25 L 80 40 Z" stroke="rgba(212,175,55,0.4)" stroke-width="0.5"
+                            fill="none" />
+                        <path d="M 25 70 L 15 80 L 10 75 L 20 60 Z" stroke="rgba(212,175,55,0.4)" stroke-width="0.5"
+                            fill="none" />
+                        <circle cx="25" cy="70" r="1.5" fill="#FFF" filter="drop-shadow(0 0 3px #D4AF37)" />
+                        <circle cx="40" cy="55" r="1" fill="#D4AF37" />
+                        <circle cx="50" cy="48" r="1.2" fill="#D4AF37" />
+                        <circle cx="75" cy="35" r="2" fill="#FFF" filter="drop-shadow(0 0 4px #D4AF37)" />
+                        <circle cx="85" cy="20" r="0.8" fill="#D4AF37" />
+                        <circle cx="90" cy="25" r="0.6" fill="#D4AF37" />
+                        <circle cx="80" cy="40" r="0.8" fill="#D4AF37" />
+                        <circle cx="15" cy="80" r="0.8" fill="#D4AF37" />
+                        <circle cx="10" cy="75" r="0.6" fill="#D4AF37" />
+                        <circle cx="20" cy="60" r="0.8" fill="#D4AF37" />
+                        <circle cx="30" cy="20" r="0.8" fill="rgba(255,255,255,0.9)" />
+                        <circle cx="80" cy="70" r="0.5" fill="rgba(255,255,255,0.6)" />
+                        <circle cx="60" cy="80" r="1" fill="rgba(255,255,255,0.8)" />
+                        <circle cx="20" cy="40" r="0.6" fill="rgba(255,255,255,0.7)" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Adornos flotantes -->
+            <i data-lucide="leaf"
+                class="absolute -top-6 -left-6  w-8 h-8  text-leaf/60  float-gentle      -rotate-45"></i>
+            <i data-lucide="moon" class="absolute -bottom-8 -left-2 w-10 h-10 text-ocean/50 float-gentle-slow"></i>
+            <i data-lucide="sparkles" class="absolute -bottom-4 -right-8 w-12 h-12 text-sun float-gentle"></i>
+        </div>
+
+        <!-- Texto narrativo con marco -->
+        <div class="max-w-3xl text-center reveal delay-300 relative mt-4">
+            <div class="bg-white/40 p-10 md:p-16 border border-clay/30 relative shadow-[0_20px_40px_rgba(0,0,0,0.05)]">
+                <div class="corner-ornament corner-tl"></div>
+                <div class="corner-ornament corner-tr"></div>
+                <div class="corner-ornament corner-bl"></div>
+                <div class="corner-ornament corner-br"></div>
+                <div class="mb-8">
+                    <i data-lucide="quote" class="w-8 h-8 text-sun/50 mx-auto"></i>
+                </div>
+                <p class="font-body text-ink/80 leading-loose text-lg md:text-xl mb-6 font-light">
+                    Este es el mapa exacto de cómo brillaba el firmamento la noche en que llegaste al mundo. El universo
+                    guardó silencio el <span class="text-ocean font-medium italic">25 de Febrero de 1973</span> para
+                    presenciar el nacimiento de un alma de agua profunda.
+                </p>
+                <p class="font-body text-ink/80 leading-loose text-lg md:text-xl mb-6 font-light">
+                    Esa noche, el Sol cruzaba la constelación de Piscis, representada en el cielo antiguo por dos peces
+                    unidos por un hilo estelar. Uno nada hacia la profundidad espiritual y el otro hacia el mundo
+                    terrenal; un reflejo perfecto de tu esencia: posees una intuición casi mágica, pero mantienes los
+                    pies en la tierra para ser el ancla de nuestra familia.
+                </p>
+                <p class="font-body text-ink/80 leading-loose text-lg md:text-xl font-light">
+                    Bajo la influencia protectora de Neptuno, las estrellas te dotaron de un océano inmenso de empatía y
+                    amor incondicional. Desde ese instante, el mundo ganó luz, y yo gané un refugio eterno.
+                </p>
+                <div class="mt-12 flex flex-col items-center justify-center">
+                    <span class="w-24 h-[1px] bg-gradient-to-r from-transparent via-sun to-transparent mb-4"></span>
+                    <div class="flex items-center gap-3 text-ocean">
+                        <span class="font-mystic text-xs tracking-[0.3em] uppercase">Registrado en las estrellas</span>
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-sun"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-clay/20 text-center relative z-10 bg-sand/80 mt-10">
+        <div class="reveal">
+            <div class="flex justify-center items-center gap-4 text-ocean mb-4">
+
+                <span class="w-8 h-[1px] bg-clay/50"></span>
+                <i data-lucide="star" class="w-5 h-5 text-ink/40"></i>
+                <span class="w-8 h-[1px] bg-clay/50"></span>
+
+            </div>
+            <p class="font-editorial italic text-ink/60 text-base">Naciste para brillar infinitamente.</p>
+        </div>
+    </footer>
+
+    <script src="cielo.js"></script>
+</body>
+
+</html>

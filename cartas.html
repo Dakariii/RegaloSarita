@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartas de tu Leona</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#F7F3E8',
+                        clay: '#D4A373',
+                        ocean: '#1E3A8A',
+                        sun: '#D4AF37',
+                        leaf: '#4A5D23',
+                        ink: '#2C2A29'
+                    },
+                    fontFamily: {
+                        mystic: ['Cinzel', 'serif'],
+                        editorial: ['Cormorant Garamond', 'serif'],
+                        body: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Íconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos compartidos y propios -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="cartas.css">
+</head>
+
+<body class="selection:bg-ocean selection:text-sand">
+
+    <!-- Decoración botánica de fondo -->
+    <div class="fixed bottom-0 right-0 opacity-10 pointer-events-none z-0 w-96 h-96 mix-blend-multiply rotate-180">
+        <svg viewBox="0 0 100 100" fill="#4A5D23">
+            <path d="M50,0 C60,20 80,30 100,40 C80,60 60,80 50,100 C40,80 20,60 0,40 C20,30 40,20 50,0 Z"
+                transform="rotate(45 50 50)" />
+        </svg>
+    </div>
+
+    <!-- Barra de Navegación -->
+    <nav class="relative z-20 px-6 py-8 max-w-5xl mx-auto flex justify-between items-center reveal active">
+        <a href="home.html"
+            class="inline-flex items-center gap-2 text-ocean hover:text-sun transition-colors font-mystic text-sm tracking-widest uppercase group">
+            <i data-lucide="arrow-left" class="w-4 h-4 group-hover:-translate-x-1 transition-transform"></i>
+            Volver al jardín
+        </a>
+    </nav>
+
+    <!-- ==============================================
+         CABECERA
+         ============================================== -->
+    <header class="relative z-10 pt-10 pb-16 text-center px-6 reveal">
+        <span class="font-mystic text-sun text-xs tracking-[0.5em] uppercase block mb-5">Escritos del
+            corazón</span>
+        <h1 class="text-5xl md:text-7xl font-editorial text-ink mb-6">
+            Cartas <span class="italic text-leaf">únicas</span>
+        </h1>
+
+        <div class="flex justify-center items-center gap-3 mt-8 text-leaf/60">
+            <i data-lucide="feather" class="w-4 h-4"></i>
+            <span class="w-10 h-[1px] bg-leaf/30"></span>
+            <i data-lucide="heart" class="w-4 h-4 fill-clay text-clay"></i>
+            <span class="w-10 h-[1px] bg-leaf/30"></span>
+            <i data-lucide="feather" class="w-4 h-4"></i>
+        </div>
+    </header>
+
+    <!-- ==============================================
+         CARTAS
+         ============================================== -->
+    <main class="relative z-10 max-w-4xl mx-auto px-6 pb-32 space-y-20">
+
+        <!-- CARTA 1 -->
+        <article class="carta reveal">
+            <div class="carta-papel">
+                <div class="carta-encabezado">
+                    <span class="font-mystic text-sun text-xs tracking-widest uppercase">De tu amor hermosita</span>
+                    <span class="font-editorial italic text-ink/40 text-sm">besitosss</span>
+                </div>
+
+                <p class="carta-saludo">Querida mami:</p>
+
+                <p>
+                    Jamás podré imaginar mi vida sin ti, porque estás en cada parte de lo que soy. En mi manera de ser y
+                    sentir, en mi forma de amar y expresar, incluso en esas pequeñas cosas que hago sin darme cuenta y
+                    que, cuando las miro bien, llevan tu nombre.
+                </p>
+                <p>
+                    No solo me enseñaste a caminar, me enseñaste a mirar el mundo, a desarrollarme, a creer en mí. Hay
+                    algo en tu forma de amar que me marcó, y que quedará para siempre en mi.
+                </p>
+                <p>
+                    Hemos tenido nuestras diferencias, claro que sí. Somos distintas, pensamos distinto, sentimos
+                    distinto a veces… pero hay una raíz que compartimos. Una conexión que simplemente no necesita
+                    explicarse, como si más allá de todo, nuestras almas supieran reconocerse.
+                </p>
+                <p>
+                    Contigo aprendí que la vida es hermosa, pero la vida contigo es el mejor regalo que puede existir, y
+                    que el amor verdadero no se mide en palabras grandes, sino en gestos constantes.
+                </p>
+                <p>
+                    Si volviera a nacer mil veces, en todas elegiría ser tu amor hermosita.
+                    Porque eres mi origen, mi refugio, mi ejemplo, mi cuchurrumín, mi sarita, mi vocecita, mi hermosa
+                    pexocha, eres todo, eres mi mamá.
+                </p>
+
+                <div class="carta-firma">
+                    <p>Te amo con el alma, feliz día mami 💖 </p>
+                    <p class="font-editorial italic text-2xl text-leaf mt-1">Tu hija.</p>
+                </div>
+            </div>
+
+
+        </article>
+
+        <!-- SEPARADOR DECORATIVO -->
+        <div class="flex items-center justify-center gap-6 reveal">
+            <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-clay/30"></span>
+            <i data-lucide="star" class="w-4 h-4 text-sun float-gentle"></i>
+            <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-clay/30"></span>
+        </div>
+
+        <!-- CARTA 2 -->
+        <article class="carta reveal">
+            <div class="carta-papel carta-papel--inclinada">
+                <div class="carta-encabezado">
+                    <span class="font-mystic text-sun text-xs tracking-widest uppercase">Del Papá</span>
+                </div>
+
+                <p class="carta-saludo">Jorquerita,</p>
+
+                <p>
+                    En este día tan especial quiero desearte un cumpleaños hermoso, lleno de alegría y momentos que te
+                    hagan sonreír.
+
+                </p>
+                <p>
+                    Deseo que nuestro cariño siga creciendo y fortaleciéndose con el tiempo, madurando como lo ha hecho
+                    desde aquellos años en que comenzábamos esta hermosa aventura de formar una familia.
+                </p>
+                <p>
+                    Hemos sido nosotros desde el principio... y seguiremos siendo nosotros, caminando juntos,
+                    aprendiendo y eligiéndonos cada día.
+                </p>
+
+                <div class="carta-firma">
+                    <p>Un abrazo grande, <br>Te quiero mucho.</p>
+                    <p class="font-editorial italic text-2xl text-leaf mt-1">Alexis Callejas</p>
+                </div>
+            </div>
+            <div class="carta-sello carta-sello--derecha">
+                <i data-lucide="waves" class="w-5 h-5 text-ocean"></i>
+            </div>
+        </article>
+
+        <!-- SEPARADOR DECORATIVO -->
+        <div class="flex items-center justify-center gap-6 reveal">
+            <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-clay/30"></span>
+            <i data-lucide="sparkles" class="w-4 h-4 text-sun float-gentle" style="animation-delay: 1s;"></i>
+            <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-clay/30"></span>
+        </div>
+
+        <!-- CARTA 3 -->
+        <article class="carta reveal">
+            <div class="carta-papel">
+                <div class="carta-encabezado">
+                    <span class="font-mystic text-sun text-xs tracking-widest uppercase">De Camilo (Chimuelo)</span>
+                    <span class="font-editorial italic text-ink/40 text-sm">Le quiero desear lo mejor siempre</span>
+                </div>
+
+                <p class="carta-saludo">Querida suegrita:</p>
+
+                <p>
+                    Para este gran día, le deseo lo mejor y que lo disfrute mucho. Le deseo plantas nuevas para
+                    florecer, muchos cambios para su cocina y casa, que tanto disfruta hacer y la hacen feliz.
+                </p>
+                <p>
+                    Le quiero decir que la aprecio mucho y aprecio lo mucho que hace por ver feliz a Pía. Nos conocemos
+                    hace poco, pero no hace falta mucho tiempo para saber que es una gran persona. Gracias por recibirme
+                    siempre con los brazos abiertos.
+                </p>
+                <p>
+                    Ojalá este año le traiga todo lo que merece. Junto a Pía, les deseo lo mejor.
+                </p>
+
+                <div class="carta-firma">
+                    <p>Feliz cumpleaños, suegrita.</p>
+                    <p class="font-editorial italic text-2xl text-leaf mt-1">Con cariño, Camilo.</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- CIERRE -->
+        <div class="text-center pt-10 reveal">
+            <div class="flex items-center justify-center gap-4 text-ocean/40 text-2xl mb-6">
+
+                <div class="flex items-center justify-center gap-6 reveal">
+                    <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-clay/30"></span>
+                    <i data-lucide="sparkles" class="w-4 h-4 text-sun float-gentle" style="animation-delay: 1s;"></i>
+                    <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-clay/30"></span>
+                </div>
+
+            </div>
+            <p class="font-editorial italic text-ink/40 text-sm">Pequeñas cartas, grandes sentimientos.</p>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-clay/20 text-center relative z-10 bg-[#F2EFE8]">
+        <div class="reveal">
+            <div class="flex justify-center items-center gap-4 text-ocean mb-4">
+                <div class="text-center pt-10 reveal">
+                    <div class="flex items-center justify-center gap-4 text-ocean/40 text-2xl mb-6">
+
+                        <span class="w-8 h-[1px] bg-clay/40"></span>
+                        <i data-lucide="heart" class="w-5 h-5 text-clay fill-clay"></i>
+                        <span class="w-8 h-[1px] bg-clay/40"></span>
+
+    </footer>
+
+    <script src="cartas.js"></script>
+</body>
+
+</html>

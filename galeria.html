@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tardes de Verano - Galería</title>
+
+    <!-- Tailwind CSS (Misma configuración) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#F7F3E8',
+                        clay: '#D4A373',
+                        ocean: '#1E3A8A',
+                        sun: '#D4AF37',
+                        leaf: '#4A5D23',
+                        ink: '#2C2A29'
+                    },
+                    fontFamily: {
+                        mystic: ['Cinzel', 'serif'],
+                        editorial: ['Cormorant Garamond', 'serif'],
+                        body: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Íconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos compartidos -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Estilos específicos de la galería -->
+    <link rel="stylesheet" href="galeria.css">
+</head>
+
+<body class="selection:bg-ocean selection:text-sand">
+
+    <!-- Decoración botánica de fondo -->
+    <div class="fixed top-20 -left-10 opacity-10 pointer-events-none z-0 w-64 h-64 mix-blend-multiply">
+        <svg viewBox="0 0 100 100" fill="#4A5D23">
+            <path d="M50,0 C60,20 80,30 100,40 C80,60 60,80 50,100 C40,80 20,60 0,40 C20,30 40,20 50,0 Z"
+                transform="rotate(-45 50 50)" />
+        </svg>
+    </div>
+
+    <!-- Barra de Navegación / Volver -->
+    <nav class="relative z-20 px-6 py-8 max-w-7xl mx-auto flex justify-between items-center reveal active">
+        <a href="home.html"
+            class="inline-flex items-center gap-2 text-ocean hover:text-sun transition-colors font-mystic text-sm tracking-widest uppercase group">
+            <i data-lucide="arrow-left" class="w-4 h-4 group-hover:-translate-x-1 transition-transform"></i>
+            Volver al jardín
+        </a>
+    </nav>
+
+    <!-- ==============================================
+         CABECERA DE LA GALERÍA
+         ============================================== -->
+    <header class="relative z-10 pt-10 pb-20 text-center px-6">
+        <div class="reveal">
+            <span class="font-mystic text-sun text-sm tracking-[0.4em] uppercase block mb-4">El archivo de nuestros
+                recuerdos</span>
+            <h1 class="text-5xl md:text-7xl font-editorial text-ink mb-6">
+                Momentos <span class="italic text-ocean">Únicos</span>
+            </h1>
+            <p class="font-body text-ink/70 max-w-xl mx-auto leading-relaxed text-lg">
+                Una colección de recuerdos, risas y lugares a los que siempre podemos volver a
+                través de estas fotografías.
+            </p>
+            <div class="flex justify-center items-center gap-3 mt-10 text-clay opacity-60">
+                <i data-lucide="camera" class="w-5 h-5"></i>
+                <span class="w-12 h-[1px] bg-clay"></span>
+                <i data-lucide="waves" class="w-5 h-5"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==============================================
+         CUADRÍCULA DE FOTOS (Estilo Scrapbook/Masonry)
+         ============================================== -->
+    <main class="relative z-10 max-w-7xl mx-auto px-6 pb-32">
+        <!-- Contenedor Masonry: 1 columna en móvil, 2 en tablet, 3 en desktop -->
+        <div class="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
+
+            <!-- FOTO 1: Polaroid rota a la izquierda -->
+            <div class="masonry-item reveal">
+                <div class="photo-polaroid rotate-[-4deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 1.jpeg" alt="[Imagen de Día de playa]"
+                        class="w-full h-auto object-cover aspect-square">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4">Desayunito.</p>
+                </div>
+            </div>
+
+            <!-- FOTO 2: Imagen en Arco -->
+            <div class="masonry-item reveal delay-100">
+                <div class="photo-arch overflow-hidden border border-clay/20">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 2.jpeg"
+                        alt="[Imagen de Caminando en la arena]"
+                        class="w-full h-auto object-cover aspect-[3/4] hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex items-center gap-2 mt-4 text-sun justify-end">
+                    <span class="font-mystic text-xs tracking-widest uppercase text-ocean">Recuerdo 01</span>
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </div>
+            </div>
+
+            <!-- FOTO 3: Polaroid rota a la derecha -->
+            <div class="masonry-item reveal delay-200">
+                <div class="photo-polaroid rotate-[3deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 3.jpeg" alt="[Imagen de Detalle de viaje]"
+                        class="w-full h-auto object-cover aspect-[4/3]">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4">Con el pesadito.</p>
+                </div>
+            </div>
+
+            <!-- FOTO 4: Polaroid limpia -->
+            <div class="masonry-item reveal">
+                <div class="photo-polaroid rotate-[-1deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 4.jpeg" alt="[Imagen de Plantas y flores]"
+                        class="w-full h-auto object-cover aspect-[3/4]">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4">Orgullosa de tu inteligencia.</p>
+                </div>
+            </div>
+
+            <!-- FOTO 5: En Arco (Café estético) -->
+            <div class="masonry-item reveal delay-100">
+                <div class="photo-arch overflow-hidden border border-clay/20 mt-4">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 5.jpeg" alt="[Imagen de Taza de café]"
+                        class="w-full h-auto object-cover aspect-[3/4] hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex items-center gap-2 mt-4 text-sun justify-start">
+                    <i data-lucide="coffee" class="w-4 h-4"></i>
+                    <span class="font-mystic text-xs tracking-widest uppercase text-ocean">Navidaaah</span>
+                </div>
+            </div>
+
+            <!-- FOTO 6: Cuadrada simple con borde -->
+            <div class="masonry-item reveal delay-200">
+                <div
+                    class="p-2 bg-[#F2EFE8] border border-clay/30 shadow-sm rotate-[2deg] hover:rotate-0 transition-all duration-300">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 6.jpeg" alt="[Imagen de Mar en calma]"
+                        class="w-full h-auto object-cover aspect-square">
+                </div>
+            </div>
+
+            <!-- FOTO 7: Polaroid rota (Conchas de mar) -->
+            <div class="masonry-item reveal">
+                <div class="photo-polaroid rotate-[4deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 7.jpeg"
+                        alt="[Imagen de Conchas de mar en la arena]" class="w-full h-auto object-cover aspect-square">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4">Tesoros encontrados.</p>
+                </div>
+            </div>
+
+            <!-- TEXTO DECORATIVO ENTRE FOTOS -->
+            <div class="masonry-item reveal delay-100 flex items-center justify-center p-8 h-full min-h-[250px]">
+                <div class="text-center">
+                    <i data-lucide="shell" class="w-8 h-8 text-clay mx-auto mb-4 float-gentle"></i>
+                    <p class="font-mystic text-ocean tracking-[0.2em] leading-loose text-sm">
+                        CADA FOTO ES <br>
+                        UN TESORO <br>
+                        MUY ESPECIAL <br>
+                        PARA MI.
+                    </p>
+                </div>
+            </div>
+
+            <!-- FOTO 8: Otra Imagen en Arco -->
+            <div class="masonry-item reveal delay-200">
+                <div class="photo-arch overflow-hidden border border-clay/20 mt-8">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 8.jpeg" alt="[Imagen de Atardecer dorado]"
+                        class="w-full h-auto object-cover aspect-square hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex items-center gap-2 mt-4 text-sun justify-end">
+                    <i data-lucide="sun" class="w-4 h-4"></i>
+                    <span class="font-mystic text-xs tracking-widest uppercase text-ocean">Familia Felizzz</span>
+                </div>
+            </div>
+
+            <!-- FOTO 9: Cuadrada Simple Inclinada Izquierda (Cielo Estrellado) -->
+            <div class="masonry-item reveal">
+                <div
+                    class="p-2 bg-[#F2EFE8] border border-clay/30 shadow-sm rotate-[-3deg] hover:rotate-0 transition-all duration-300">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 9.jpeg" alt="[Imagen de Cielo estrellado]"
+                        class="w-full h-auto object-cover aspect-[4/3]">
+                </div>
+            </div>
+
+            <!-- FOTO 10: Polaroid muy inclinada -->
+            <div class="masonry-item reveal delay-100">
+                <div class="photo-polaroid rotate-[5deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 10.jpeg" alt="[Imagen de Sombrero de playa]"
+                        class="w-full h-auto object-cover aspect-video">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4">Languetazo.</p>
+                </div>
+            </div>
+
+            <!-- FOTO 11: En Arco (Olas) -->
+            <div class="masonry-item reveal delay-200">
+                <div class="photo-arch overflow-hidden border border-clay/20 mt-6">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 11.jpeg" alt="[Imagen de Olas del mar]"
+                        class="w-full h-auto object-cover aspect-square hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex items-center gap-2 mt-4 text-sun justify-start">
+                    <i data-lucide="waves" class="w-4 h-4"></i>
+                    <span class="font-mystic text-xs tracking-widest uppercase text-ocean">año nuevo</span>
+                </div>
+            </div>
+
+            <!-- FOTO 12: Polaroid (Hojas) -->
+            <div class="masonry-item reveal">
+                <div class="photo-polaroid rotate-[-5deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 12.jpeg"
+                        alt="[Imagen de Hojas verdes de planta]" class="w-full h-auto object-cover aspect-[3/4]">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4">Tu Titulación.</p>
+                </div>
+            </div>
+
+            <!-- FOTO 13: Polaroid final -->
+            <div class="masonry-item reveal delay-100">
+                <div class="photo-polaroid rotate-[-3deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 13.jpeg"
+                        alt="[Imagen de Naturaleza y manos]" class="w-full h-auto object-cover aspect-[4/5]">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4">Tú y yo.</p>
+                </div>
+            </div>
+
+            <!-- FOTO 14: Cuadrada inclinada -->
+            <div class="masonry-item reveal">
+                <div
+                    class="p-2 bg-[#F2EFE8] border border-clay/30 shadow-sm rotate-[2deg] hover:rotate-0 transition-all duration-300">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 14.jpeg" alt="Foto 14"
+                        class="w-full h-auto object-cover aspect-square">
+                </div>
+            </div>
+
+            <!-- FOTO 15: Polaroid -->
+            <div class="masonry-item reveal delay-100">
+                <div class="photo-polaroid rotate-[3deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 15.jpeg" alt="Foto 15"
+                        class="w-full h-auto object-cover aspect-[4/5]">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4"></p>
+                </div>
+            </div>
+
+            <!-- FOTO 16: Arco -->
+            <div class="masonry-item reveal delay-200">
+                <div class="photo-arch overflow-hidden border border-clay/20">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 16.jpeg" alt="Foto 16"
+                        class="w-full h-auto object-cover aspect-[3/4] hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex items-center gap-2 mt-4 text-sun justify-end">
+                    <span class="font-mystic text-xs tracking-widest uppercase text-ocean">Recuerdo 02</span>
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </div>
+            </div>
+
+            <!-- FOTO 17: Polaroid -->
+            <div class="masonry-item reveal">
+                <div class="photo-polaroid rotate-[-4deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 17.png" alt="Foto 17"
+                        class="w-full h-auto object-cover aspect-square">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4"></p>
+                </div>
+            </div>
+
+            <!-- FOTO 18: Cuadrada -->
+            <div class="masonry-item reveal delay-100">
+                <div
+                    class="p-2 bg-[#F2EFE8] border border-clay/30 shadow-sm rotate-[-2deg] hover:rotate-0 transition-all duration-300">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 18.jpeg" alt="Foto 18"
+                        class="w-full h-auto object-cover aspect-[4/3]">
+                </div>
+            </div>
+
+            <!-- FOTO 19: Polaroid inclinada -->
+            <div class="masonry-item reveal delay-200">
+                <div class="photo-polaroid rotate-[5deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 19.jpeg" alt="Foto 19"
+                        class="w-full h-auto object-cover aspect-video">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4"></p>
+                </div>
+            </div>
+
+            <!-- FOTO 20: Arco -->
+            <div class="masonry-item reveal">
+                <div class="photo-arch overflow-hidden border border-clay/20 mt-4">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 20.jpeg" alt="Foto 20"
+                        class="w-full h-auto object-cover aspect-[3/4] hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex items-center gap-2 mt-4 text-sun justify-start">
+                    <i data-lucide="sun" class="w-4 h-4"></i>
+                    <span class="font-mystic text-xs tracking-widest uppercase text-ocean">Recuerdo 03</span>
+                </div>
+            </div>
+
+            <!-- FOTO 21: Polaroid -->
+            <div class="masonry-item reveal delay-100">
+                <div class="photo-polaroid rotate-[-3deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 21.jpeg" alt="Foto 21"
+                        class="w-full h-auto object-cover aspect-[3/4]">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4"></p>
+                </div>
+            </div>
+
+            <!-- FOTO 22: Cuadrada rotada -->
+            <div class="masonry-item reveal delay-200">
+                <div
+                    class="p-2 bg-[#F2EFE8] border border-clay/30 shadow-sm rotate-[1deg] hover:rotate-0 transition-all duration-300">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 22.jpeg" alt="Foto 22"
+                        class="w-full h-auto object-cover aspect-square">
+                </div>
+            </div>
+
+            <!-- FOTO 23: Polaroid -->
+            <div class="masonry-item reveal">
+                <div class="photo-polaroid rotate-[2deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 23.jpeg" alt="Foto 23"
+                        class="w-full h-auto object-cover aspect-[4/3]">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4"></p>
+                </div>
+            </div>
+
+            <!-- FOTO 24: Arco -->
+            <div class="masonry-item reveal delay-100">
+                <div class="photo-arch overflow-hidden border border-clay/20 mt-6">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 24.jpeg" alt="Foto 24"
+                        class="w-full h-auto object-cover aspect-square hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex items-center gap-2 mt-4 text-sun justify-end">
+                    <i data-lucide="waves" class="w-4 h-4"></i>
+                    <span class="font-mystic text-xs tracking-widest uppercase text-ocean">Recuerdo 04</span>
+                </div>
+            </div>
+
+            <!-- FOTO 25: Polaroid -->
+            <div class="masonry-item reveal delay-200">
+                <div class="photo-polaroid rotate-[-5deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 25.jpeg" alt="Foto 25"
+                        class="w-full h-auto object-cover aspect-[4/5]">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4"></p>
+                </div>
+            </div>
+
+            <!-- FOTO 26: Cuadrada simple -->
+            <div class="masonry-item reveal">
+                <div
+                    class="p-2 bg-[#F2EFE8] border border-clay/30 shadow-sm rotate-[-1deg] hover:rotate-0 transition-all duration-300">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 26.jpeg" alt="Foto 26"
+                        class="w-full h-auto object-cover aspect-[3/4]">
+                </div>
+            </div>
+
+            <!-- FOTO 27: Polaroid -->
+            <div class="masonry-item reveal delay-100">
+                <div class="photo-polaroid rotate-[4deg]">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 27.jpeg" alt="Foto 27"
+                        class="w-full h-auto object-cover aspect-square">
+                    <p class="font-editorial italic text-center text-ink text-xl mt-4"></p>
+                </div>
+            </div>
+
+            <!-- FOTO 28: Arco final -->
+            <div class="masonry-item reveal delay-200">
+                <div class="photo-arch overflow-hidden border border-clay/20">
+                    <img src="imagenes/02 - Tardes de Verano (galeria)/foto 28.jpeg" alt="Foto 28"
+                        class="w-full h-auto object-cover aspect-[3/4] hover:scale-105 transition-transform duration-700">
+                </div>
+                <div class="flex items-center gap-2 mt-4 text-sun justify-start">
+                    <i data-lucide="heart" class="w-4 h-4 fill-clay text-clay"></i>
+                    <span class="font-mystic text-xs tracking-widest uppercase text-ocean">Recuerdo 05</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Cierre poético de la galería -->
+        <div class="mt-28 reveal">
+            <!-- Separador decorativo -->
+            <div class="flex items-center justify-center gap-6 mb-16">
+                <span class="h-[1px] w-24 bg-gradient-to-r from-transparent to-clay/40"></span>
+                <i data-lucide="heart" class="w-5 h-5 text-clay fill-clay"></i>
+                <span class="h-[1px] w-24 bg-gradient-to-l from-transparent to-clay/40"></span>
+            </div>
+
+            <!-- Texto central -->
+            <div class="max-w-2xl mx-auto text-center px-6">
+                <span class="font-mystic text-sun text-xs tracking-[0.5em] uppercase block mb-8">Nuestra historia en
+                    imágenes</span>
+
+                <p class="font-editorial text-3xl md:text-4xl italic text-ink leading-relaxed mb-8">
+                    Cada una de estas fotos guarda un pedacito de nosotras una risa, una tarde, un momento hermoso que
+                    <span class="text-ocean">no necesita palabras para contarse.</span>
+                </p>
+
+
+
+                <!-- Firma -->
+                <div class="mt-12 flex flex-col items-center gap-4">
+                    <div class="flex items-center gap-4 text-ocean/50 text-2xl">
+
+                        <span class="w-6 h-[1px] bg-clay/50"></span>
+                        <i data-lucide="infinity" class="w-5 h-5 text-clay"></i>
+                        <span class="w-6 h-[1px] bg-clay/50"></span>
+
+                    </div>
+                    <p class="font-mystic text-xs text-ink/40 tracking-[0.4em] uppercase">Con mucho amor.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==============================================
+         FOOTER
+         ============================================== -->
+    <footer class="py-12 border-t border-clay/20 text-center relative z-10 bg-[#F2EFE8]">
+        <div class="reveal">
+            <div class="flex justify-center items-center gap-4 text-ocean mb-4">
+
+                <span class="w-4 h-[1px] bg-clay"></span>
+
+            </div>
+            <p class="font-editorial italic text-ink/60 text-sm">Nuestro Álbum.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript de la galería -->
+    <script src="galeria.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semillas de Amor — Detalles</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#F7F3E8',
+                        clay: '#D4A373',
+                        ocean: '#1E3A8A',
+                        sun: '#D4AF37',
+                        leaf: '#4A5D23',
+                        ink: '#2C2A29'
+                    },
+                    fontFamily: {
+                        mystic: ['Cinzel', 'serif'],
+                        editorial: ['Cormorant Garamond', 'serif'],
+                        body: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Íconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos compartidos y propios -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="semillas.css">
+</head>
+
+<body class="selection:bg-ocean selection:text-sand">
+
+    <!-- Decoración botánica de fondo -->
+    <div class="fixed top-0 left-0 opacity-5 pointer-events-none z-0 w-full h-full mix-blend-multiply overflow-hidden">
+        <svg class="absolute top-20 -left-20 w-96 h-96" viewBox="0 0 100 100" fill="#4A5D23">
+            <path d="M50,0 C60,20 80,30 100,40 C80,60 60,80 50,100 C40,80 20,60 0,40 C20,30 40,20 50,0 Z"
+                transform="rotate(-30 50 50)" />
+        </svg>
+        <svg class="absolute bottom-20 -right-20 w-96 h-96" viewBox="0 0 100 100" fill="#D4AF37">
+            <path d="M50,0 C60,20 80,30 100,40 C80,60 60,80 50,100 C40,80 20,60 0,40 C20,30 40,20 50,0 Z"
+                transform="rotate(45 50 50)" />
+        </svg>
+    </div>
+
+    <!-- Barra de Navegación -->
+    <nav class="relative z-20 px-6 py-8 max-w-7xl mx-auto flex justify-between items-center reveal active">
+        <a href="home.html"
+            class="inline-flex items-center gap-2 text-ocean hover:text-sun transition-colors font-mystic text-sm tracking-widest uppercase group">
+            <i data-lucide="arrow-left" class="w-4 h-4 group-hover:-translate-x-1 transition-transform"></i>
+            Volver al jardín
+        </a>
+
+    </nav>
+
+    <!-- ==============================================
+         CABECERA
+         ============================================== -->
+    <header class="relative z-10 pt-10 pb-16 text-center px-6">
+        <div class="reveal">
+            <span class="font-mystic text-sun text-sm tracking-[0.4em] uppercase block mb-4">La colección de tus
+                virtudes</span>
+            <h1 class="text-5xl md:text-7xl font-editorial text-ink mb-6">
+                Cositas que <span class="italic text-ocean">Amo</span>
+            </h1>
+            <p class="font-body text-ink/70 max-w-xl mx-auto leading-relaxed text-lg mb-8">
+                Hay tantas cosas que te hacen ser tú. Aquí voy guardando esos pequeños detalles, tus manías y tus gestos
+                que plantan alegría en mis días.
+            </p>
+
+        </div>
+    </header>
+
+    <!-- ==============================================
+         TABLERO DE DETALLES (Mosaico Asimétrico)
+         ============================================== -->
+    <main class="relative z-10 max-w-6xl mx-auto px-6 pb-32">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
+
+            <!-- TARJETA 1 -->
+            <div class="md:col-span-5 reveal">
+                <div class="seed-card p-8 md:p-10 h-full tilt-left group flex flex-col justify-center">
+                    <div
+                        class="w-12 h-12 rounded-full border border-clay/50 flex items-center justify-center mb-6 text-clay group-hover:bg-clay group-hover:text-sand transition-colors duration-500">
+                        <i data-lucide="smile" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-mystic text-2xl text-ocean mb-3">La risa armoniosa</h3>
+                    <p class="font-body text-ink/70 leading-relaxed">
+                        Tu risa tan única que hasta la heredé. Que por más fea que la encontremos, suena a hogar, como
+                        esos momentos donde todo está bien. Es armonía que sana, que aligera los días pesados y que nos
+                        llena de felicidad.
+                    </p>
+                </div>
+            </div>
+
+            <!-- TARJETA 2 (con imagen de fondo suave) -->
+            <div class="md:col-span-7 reveal delay-100">
+                <div
+                    class="seed-card p-8 md:p-10 h-full tilt-right group relative overflow-hidden flex flex-col justify-center">
+                    <div
+                        class="absolute right-0 bottom-0 w-1/2 h-full opacity-10 group-hover:opacity-20 transition-opacity duration-700 pointer-events-none">
+                        <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?q=80&w=400&auto=format&fit=crop"
+                            class="w-full h-full object-cover mask-image-gradient">
+                    </div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-12 h-12 rounded-full border border-leaf/50 flex items-center justify-center mb-6 text-leaf group-hover:bg-leaf group-hover:text-sand transition-colors duration-500">
+                            <i data-lucide="lightbulb" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-mystic text-2xl text-ocean mb-3">Tu radiante inteligencia</h3>
+                        <p class="font-body text-ink/70 leading-relaxed max-w-md">
+                            Tu mente brillante con una luz propia. No es solo lo que sabes, sino cómo piensas, cómo
+                            entiendes, cómo escuchas, cómo percibes, cómo miras la vida. Me inspiras a crecer, a
+                            cuestionar, a aprender y a admirar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TARJETA 3 -->
+            <div class="md:col-span-4 reveal">
+                <div class="seed-card p-8 md:p-10 h-full group text-center flex flex-col items-center justify-center">
+                    <i data-lucide="home" class="w-10 h-10 text-sun mb-6 float-gentle"></i>
+                    <h3 class="font-mystic text-2xl text-ocean mb-3">La calidez de tu compañía</h3>
+                    <p class="font-body text-ink/70 leading-relaxed">
+                        Estar contigo es sentir tanto. Es esa sensación de paz que no necesita ruido ni explicación.
+                        Eres más allá de mi espacio seguro, eres mi mamá y la persona más importante de mi vida y de mi
+                        corazón, sin ti no sería lo que soy, y no estaría donde estoy, gracias por ser mi vocecita
+                        pesada y más bella.
+                    </p>
+                    <div class="mt-8 pt-6 border-t border-clay/20 w-1/2 mx-auto">
+                        <span class="font-mystic text-xs tracking-widest text-clay uppercase">Piscis ♓</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CITA DECORATIVA -->
+            <div class="md:col-span-4 reveal delay-100 flex items-center justify-center p-8">
+                <div class="text-center">
+                    <i data-lucide="quote" class="w-8 h-8 text-clay/40 mx-auto mb-4"></i>
+                    <p class="font-editorial italic text-2xl md:text-3xl text-ink/90 leading-snug">
+                        "Eres la suma de un millón de <span class="text-ocean">pequeños detalles</span> hermosos."
+                    </p>
+                </div>
+            </div>
+
+            <!-- TARJETA 4 -->
+            <div class="md:col-span-4 reveal delay-200">
+                <div
+                    class="seed-card p-8 md:p-10 h-full tilt-left group flex flex-col items-center text-center justify-center">
+                    <div
+                        class="w-12 h-12 rounded-full border border-ocean/50 flex items-center justify-center mb-6 text-ocean group-hover:bg-ocean group-hover:text-sand transition-colors duration-500">
+                        <i data-lucide="heart" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-mystic text-2xl text-ocean mb-3">Tu inmenso amor</h3>
+                    <p class="font-body text-ink/70 leading-relaxed">
+                        Amas sin límites y eso es tan puro. Tu amor es generoso, paciente y verdadero. Es ese tipo de
+                        amor que me sostiene, que abraza y que incluso no hay palabras suficientes para describir el
+                        hermoso sentimiento que nos une.
+                    </p>
+                </div>
+            </div>
+
+            <!-- TARJETA 5 -->
+            <div class="md:col-span-6 reveal">
+                <div class="seed-card p-8 md:p-10 h-full tilt-right group flex flex-col md:flex-row items-center gap-8">
+                    <div
+                        class="w-16 h-16 shrink-0 rounded-full bg-sand border border-sun flex items-center justify-center text-sun shadow-inner">
+                        <i data-lucide="shield" class="w-6 h-6 float-gentle"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-mystic text-2xl text-ocean mb-2">La grandeza de tu fuerza</h3>
+                        <p class="font-body text-ink/70 leading-relaxed">
+                            Eres una mujer fuerte y poderosa, cada vez que te levantas, en cada vez que sigues adelante.
+                            Es una fuerza noble y profundamente inspiradora.
+
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TARJETA 6 -->
+            <div class="md:col-span-6 reveal delay-100">
+                <div
+                    class="seed-card p-8 md:p-10 h-full tilt-left group flex flex-col md:flex-row-reverse items-center text-right gap-8">
+                    <div
+                        class="w-16 h-16 shrink-0 rounded-full bg-sand border border-ocean flex items-center justify-center text-ocean shadow-inner">
+                        <i data-lucide="infinity" class="w-6 h-6 float-gentle-reverse"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-mystic text-2xl text-ocean mb-2">Nuestra conexión</h3>
+                        <p class="font-body text-ink/70 leading-relaxed">
+                            Lo nuestro va más allá de lo visible. Es una unión que entendemos y sentimos solo nosotras.
+                            Es complicidad, es apoyo, es ese lazo que ni el tiempo, ni la distancia, ni nada de los nada
+                            puede romper.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Cierre -->
+        <div class="text-center mt-24 reveal">
+            <p class="font-editorial italic text-ink/60 text-lg">Y la lista sigue creciendo cada día...</p>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-clay/20 text-center relative z-10 bg-[#F2EFE8]">
+        <div class="reveal">
+            <div class="flex justify-center items-center gap-4 text-ocean mb-4">
+
+                <span class="w-4 h-[1px] bg-clay"></span>
+                <i data-lucide="sparkles" class="w-3 h-3 text-sun"></i>
+                <span class="w-4 h-[1px] bg-clay"></span>
+
+            </div>
+            <p class="font-editorial italic text-ink/60 text-sm">Guardando cada pedacito de ti.</p>
+        </div>
+    </footer>
+
+    <script src="semillas.js"></script>
+</body>
+
+</html>

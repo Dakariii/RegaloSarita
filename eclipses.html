@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eclipses de Sol y Luna — Nuestro Equilibrio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#F7F3E8',
+                        clay: '#D4A373',
+                        ocean: '#1E3A8A',
+                        sun: '#D4AF37',
+                        leaf: '#4A5D23',
+                        ink: '#2C2A29'
+                    },
+                    fontFamily: {
+                        mystic: ['Cinzel', 'serif'],
+                        editorial: ['Cormorant Garamond', 'serif'],
+                        body: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Íconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Lato:wght@300;400&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos compartidos y propios -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="eclipses.css">
+</head>
+
+<body class="selection:bg-ocean selection:text-sand relative">
+
+    <!-- Decoración Astrológica de fondo (órbitas) -->
+    <div
+        class="fixed top-0 left-0 w-full h-full pointer-events-none z-0 overflow-hidden flex items-center justify-center opacity-5">
+        <div class="absolute w-[80vw] h-[80vw] md:w-[40vw] md:h-[40vw] rounded-full border border-ink spin-slow"></div>
+        <div class="absolute w-[100vw] h-[100vw] md:w-[60vw] md:h-[60vw] rounded-full border border-ink spin-slow"
+            style="animation-direction: reverse; animation-duration: 60s;"></div>
+    </div>
+
+    <!-- Barra de Navegación -->
+    <nav class="relative z-20 px-6 py-8 max-w-7xl mx-auto flex justify-between items-center reveal active">
+        <a href="home.html"
+            class="inline-flex items-center gap-2 text-ocean hover:text-sun transition-colors font-mystic text-sm tracking-widest uppercase group">
+            <i data-lucide="arrow-left" class="w-4 h-4 group-hover:-translate-x-1 transition-transform"></i>
+            Volver al jardín
+        </a>
+        <div class="flex items-center text-sun gap-1 float-gentle">
+            <i data-lucide="sun" class="w-5 h-5"></i>
+            <span class="text-ocean mx-1 font-editorial italic text-lg">+</span>
+            <i data-lucide="moon" class="w-5 h-5 text-ocean"></i>
+        </div>
+    </nav>
+
+    <!-- ==============================================
+         CABECERA
+         ============================================== -->
+    <header class="relative z-10 pt-10 pb-20 text-center px-6">
+        <div class="reveal">
+            <span class="font-mystic text-sun text-sm tracking-[0.4em] uppercase block mb-6">Astrología y
+                Equilibrio</span>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-editorial text-ink mb-6">
+                Eclipses de <br>
+                <span class="italic text-ocean">Sol y Luna</span>
+            </h1>
+            <p class="font-body text-ink/70 max-w-2xl mx-auto leading-relaxed text-lg mb-10">
+                Tú eres agua profunda, yo soy fuego vivo. En teoría, deberíamos apagarnos o evaporarnos, pero en la
+                práctica, creamos el equilibrio más hermoso del universo.
+            </p>
+
+            <!-- Ícono entrelazado Sol/Luna -->
+            <div class="relative w-24 h-24 mx-auto float-gentle-slow flex items-center justify-center">
+                <i data-lucide="sun" class="absolute w-12 h-12 text-sun transform -translate-x-3"></i>
+                <i data-lucide="moon" class="absolute w-12 h-12 text-ocean transform translate-x-3"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==============================================
+         CONTENIDO PRINCIPAL
+         ============================================== -->
+    <main class="relative z-10 max-w-6xl mx-auto px-6 pb-32">
+
+        <!-- SECCIÓN 1: Imagen y texto introductorio -->
+        <div class="flex flex-col md:flex-row items-center gap-12 lg:gap-20 mb-32">
+
+            <!-- Imagen mística -->
+            <div class="w-full md:w-1/2 reveal tilt-left">
+                <div class="mystic-photo aspect-[3/4] w-full max-w-md mx-auto border-4 border-sand">
+                    <img src="imagenes/04 - Eclipses de Sol y Luna/foto eclipse.jpeg" alt="Eclipse de sol y luna"
+                        class="w-full h-full object-cover">
+                </div>
+                <p class="text-center font-editorial italic text-ocean mt-6 text-lg">El universo conspiró a nuestro
+                    favor.</p>
+            </div>
+
+            <!-- Texto -->
+            <div class="w-full md:w-1/2 reveal delay-100">
+                <h2 class="font-mystic text-3xl text-ink mb-6">El Complemento Perfecto</h2>
+                <p class="font-body text-ink/80 leading-loose text-lg mb-6">
+                    Dicen que los signos de fuego (Leo) y los signos de agua (Piscis) son opuestos. El fuego necesita
+                    consumir, brillar y moverse. El agua necesita fluir, profundizar y sentir.
+                </p>
+                <p class="font-body text-ink/80 leading-loose text-lg mb-8">
+                    Sin embargo, cuando mi fuego quema demasiado, tu agua me calma. Y cuando tus aguas se vuelven muy
+                    frías o nostálgicas, mi sol está ahí para darte calor. Somos el eclipse perfecto.
+                </p>
+                <div class="flex items-center gap-4 text-sun">
+                    <i data-lucide="sparkles" class="w-6 h-6"></i>
+                    <span class="w-full h-[1px] bg-gradient-to-r from-sun to-transparent"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 2: Tarjetas de dualidad -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 mb-32">
+
+            <!-- TARJETA LEO -->
+            <div class="astral-card p-10 md:p-14 reveal tilt-right flex flex-col items-center text-center group">
+                <div
+                    class="w-20 h-20 rounded-full border border-sun flex items-center justify-center mb-8 text-sun group-hover:bg-sun group-hover:text-sand transition-colors duration-700">
+                    <i data-lucide="sun" class="w-8 h-8"></i>
+                </div>
+                <h3 class="font-mystic text-3xl text-ink mb-2">El León</h3>
+                <span class="font-editorial italic text-sun text-xl mb-6 block">Fuego · Sol · Energía</span>
+                <p class="font-body text-ink/70 leading-relaxed">
+                    Soy el impulso, la fuerza que a veces choca con el mundo y la luz que siempre intenta verte sonreír.
+                    Mi fuego es ruidoso y apasionado, pero a veces me agoto. Es ahí cuando busco refugio en ti, porque
+                    solo tú sabes cómo apaciguar mis tormentas de fuego sin apagar mi luz.
+                </p>
+            </div>
+
+            <!-- TARJETA PISCIS -->
+            <div
+                class="astral-card p-10 md:p-14 reveal delay-100 tilt-left flex flex-col items-center text-center group mt-0 md:mt-16">
+                <div
+                    class="w-20 h-20 rounded-full border border-ocean flex items-center justify-center mb-8 text-ocean group-hover:bg-ocean group-hover:text-sand transition-colors duration-700">
+                    <i data-lucide="moon" class="w-8 h-8"></i>
+                </div>
+                <h3 class="font-mystic text-3xl text-ink mb-2">El Pez</h3>
+                <span class="font-editorial italic text-ocean text-xl mb-6 block">Agua · Luna · Empatía</span>
+                <p class="font-body text-ink/70 leading-relaxed">
+                    Eres la profundidad, la intuición que lee mis silencios y la calma que abraza. Tu agua fluye y nutre
+                    todo a su paso. Tienes esa magia lunar que ilumina en la oscuridad. Eres mi faro y mi refugio, el
+                    único océano en el que mi fuego no teme sumergirse.
+                </p>
+            </div>
+        </div>
+
+        <!-- SECCIÓN 3: Animación Cósmica Leo & Piscis -->
+        <div class="reveal flex justify-center">
+            <div class="cosmic-scene" aria-hidden="true">
+                <div class="cosmic-orb orb-leo">&#9804;</div>
+                <div class="cosmic-orb orb-pisces">&#9811;</div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-12 border-t border-clay/20 text-center relative z-10 bg-[#F2EFE8]">
+        <div class="reveal">
+            <div class="flex justify-center items-center gap-4 text-ocean mb-4">
+                <span class="text-sun"></span>
+                <span class="w-4 h-[1px] bg-clay"></span>
+                <i data-lucide="sparkles" class="w-3 h-3 text-sun"></i>
+                <span class="w-4 h-[1px] bg-clay"></span>
+
+            </div>
+            <p class="font-editorial italic text-ink/60 text-sm">Escrito bajo el mismo cielo.</p>
+        </div>
+    </footer>
+
+    <script src="eclipses.js"></script>
+</body>
+
+</html>

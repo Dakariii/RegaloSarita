@@ -1,0 +1,78 @@
+╔══════════════════════════════════════════════════════════╗
+║           GUÍA DE IMÁGENES - Cumpleaños Suegrilla        ║
+╚══════════════════════════════════════════════════════════╝
+
+  Formatos aceptados: .jpg  .jpeg  .png  .webp
+  → Copia tus fotos en la carpeta que corresponda
+  → Luego avísale al asistente para actualizar el HTML
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📁 01 - Portada (home)\
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Fotos que aparecen en la pantalla de inicio.
+
+  ► foto-principal.jpg       → Foto grande del héroe (derecha arriba)
+  ► foto-polaroid.jpg        → Segunda foto superpuesta (abajo izquierda)
+  ► foto-vinilo.jpg          → Foto pequeña en el centro del vinilo
+
+  Tamaño ideal: 800×600 px o más
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📁 02 - Tardes de Verano (galeria)\
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  El álbum de fotos. ¡Aquí van TODAS las fotos personales!
+
+  ► foto-01.jpg
+  ► foto-02.jpg
+  ► foto-03.jpg
+  ► (y todas las que quieras agregar...)
+
+  Tamaño ideal: 800×600 px o más
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📁 03 - Semillas de Amor\
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Foto de la sección "Los pequeños detalles que amo de ti".
+
+  ► foto-semillas.jpg
+
+  Tamaño ideal: 400×400 px
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📁 04 - Eclipses de Sol y Luna\
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Foto de la sección de astrología Leo + Piscis.
+
+  ► foto-eclipse.jpg
+
+  Tamaño ideal: 800×600 px
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📁 05 - El Cielo que te Vio Nacer\
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Foto del cielo / mapa estelar del día de su nacimiento.
+
+  ► foto-cielo.jpg
+
+  Tamaño ideal: 1200×800 px (imagen grande de fondo)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📁 06 - Cartas de tu Leona\
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Fotos decorativas para la sección de cartas escritas.
+
+  ► foto-carta.jpg
+
+  Tamaño ideal: 600×400 px
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  📁 07 - La Ultima Carta\
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Foto o imagen para la carta final.
+
+  ► foto-ultima.jpg
+
+  Tamaño ideal: 800×600 px
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ⚠️ NO muevas ni renombres la carpeta principal "imagenes"

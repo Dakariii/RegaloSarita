@@ -1,0 +1,22 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS DE LA GALERÍA
+   ========================================= */
+
+/* Sobrescribe el hover de polaroid para la galería (más dramático) */
+.photo-polaroid:hover {
+    transform: scale(1.05) translateY(-10px) rotate(0deg) !important;
+    z-index: 50;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Sobrescribe el hover de arch para la galería */
+.photo-arch:hover {
+    transform: translateY(-10px);
+    box-shadow: -15px 15px 0px rgba(212, 175, 55, 0.2);
+}
+
+/* Masonry: evitar que los items se corten entre columnas */
+.masonry-item {
+    break-inside: avoid;
+    margin-bottom: 2rem;
+}

@@ -1,0 +1,62 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS DE SEMILLAS DE AMOR
+   ========================================= */
+
+/* Animación flotante inversa */
+.float-gentle-reverse {
+    animation: float-reverse 7s ease-in-out infinite;
+}
+
+@keyframes float-reverse {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(15px) rotate(-2deg);
+    }
+}
+
+/* Tarjetas tipo nota botánica */
+.seed-card {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+        border-color 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+    will-change: transform;
+    position: relative;
+}
+
+.seed-card::after {
+    content: '';
+    position: absolute;
+    inset: 4px;
+    border: 1px dashed rgba(44, 42, 41, 0.1);
+    pointer-events: none;
+}
+
+.seed-card:hover {
+    transform: translateY(-8px) scale(1.02) !important;
+    box-shadow: 0 20px 40px rgba(30, 58, 138, 0.08);
+    border-color: rgba(212, 175, 55, 0.6);
+    z-index: 10;
+}
+
+/* Rotaciones estilo scrapbook */
+.tilt-left {
+    transform: rotate(-2deg);
+}
+
+.tilt-right {
+    transform: rotate(2deg);
+}
+
+/* Máscara de imagen (tarjeta 2) */
+.mask-image-gradient {
+    mask-image: linear-gradient(to right, transparent, black);
+    -webkit-mask-image: linear-gradient(to right, transparent, black);
+}

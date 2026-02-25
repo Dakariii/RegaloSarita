@@ -1,0 +1,175 @@
+/* --- ESTILOS GLOBALES Y TEXTURA --- */
+body {
+    background-color: #F7F3E8;
+    color: #2C2A29;
+    overflow-x: hidden;
+    /* Textura de ruido tipo papel/arena muy sutil */
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+}
+
+/* --- ROMPIENDO LA ESTRUCTURA (Collage & Free-floating) --- */
+.stamp-rotate {
+    animation: spin-slow 25s linear infinite;
+}
+
+@keyframes spin-slow {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.float-gentle {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Imágenes irregulares tipo Scrapbook */
+.photo-polaroid {
+    background: white;
+    padding: 10px 10px 40px 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transform: rotate(-3deg);
+    transition: transform 0.4s;
+}
+
+.photo-polaroid:hover {
+    transform: rotate(0deg) scale(1.02) translateY(-5px);
+    z-index: 20;
+}
+
+.photo-arch {
+    border-radius: 100vw 100vw 0 0;
+    box-shadow: -15px 15px 0px rgba(30, 58, 138, 0.1);
+    /* Sombra azul océano */
+}
+
+/* --- TIPOGRAFÍA DECORATIVA --- */
+.outline-text {
+    color: transparent;
+    -webkit-text-stroke: 1px #1E3A8A;
+    /* Contorno azul */
+    opacity: 0.3;
+}
+
+/* --- ANIMACIONES DE ENTRADA (REVEAL) --- */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s cubic-bezier(0.2, 0.8, 0.2, 1),
+        transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
+    will-change: opacity, transform;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-50px) rotate(-5deg);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+    will-change: opacity, transform;
+}
+
+.reveal-left.active {
+    opacity: 1;
+    transform: translateX(0) rotate(-3deg);
+}
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(50px) rotate(5deg);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+    will-change: opacity, transform;
+}
+
+.reveal-right.active {
+    opacity: 1;
+    transform: translateX(0) rotate(3deg);
+}
+
+/* --- CARTAS ASTRALES (Tarot Style) --- */
+.astral-card {
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    background: rgba(247, 243, 232, 0.95);
+    position: relative;
+    overflow: hidden;
+}
+
+.astral-card::before {
+    content: '';
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    right: 5px;
+    bottom: 5px;
+    border: 1px dashed rgba(30, 58, 138, 0.3);
+    pointer-events: none;
+}
+
+/* --- ANIMACIONES COMPARTIDAS --- */
+
+/* Flotación lenta (9s) — usado en eclipses y cielo */
+.float-gentle-slow {
+    animation: float 9s ease-in-out infinite;
+}
+
+/* Reveal con escala — usado en cielo */
+.reveal-scale {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 1.5s cubic-bezier(0.2, 0.8, 0.2, 1),
+        transform 1.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+    will-change: opacity, transform;
+}
+
+.reveal-scale.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Esquinas de filigrana dorada — usado en cielo y ultima-carta */
+.corner-ornament {
+    position: absolute;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+}
+
+.corner-tl {
+    top: -10px;
+    left: -10px;
+    border-right: none;
+    border-bottom: none;
+}
+
+.corner-tr {
+    top: -10px;
+    right: -10px;
+    border-left: none;
+    border-bottom: none;
+}
+
+.corner-bl {
+    bottom: -10px;
+    left: -10px;
+    border-right: none;
+    border-top: none;
+}
+
+.corner-br {
+    bottom: -10px;
+    right: -10px;
+    border-left: none;
+    border-top: none;
+}

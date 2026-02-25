@@ -1,0 +1,212 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS DE ECLIPSES DE SOL Y LUNA
+   ========================================= */
+
+/* Animaciones adicionales */
+.spin-slow {
+    animation: spin-orbits 40s linear infinite;
+}
+
+@keyframes spin-orbits {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Tarjetas astrales */
+.astral-card {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(30, 58, 138, 0.15);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.04);
+    transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+        border-color 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+    will-change: transform;
+    position: relative;
+}
+
+.astral-card::before {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    pointer-events: none;
+}
+
+.astral-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(30, 58, 138, 0.1);
+    border-color: rgba(212, 175, 55, 0.5);
+    z-index: 10;
+}
+
+/* Foto mística con arco */
+.mystic-photo {
+    border-radius: 100vw 100vw 0 0;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.mystic-photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent, rgba(30, 58, 138, 0.2));
+    mix-blend-mode: overlay;
+    pointer-events: none;
+}
+
+/* Rotaciones estilo scrapbook */
+.tilt-left {
+    transform: rotate(-3deg);
+}
+
+.tilt-right {
+    transform: rotate(3deg);
+}
+
+/* ===========================================
+   ANIMACIÓN CÓSMICA LEO & PISCIS
+   =========================================== */
+
+.cosmic-scene {
+    position: relative;
+    width: 480px;
+    height: 480px;
+    margin: 4rem auto;
+}
+
+/* Órbita elíptica visible */
+.cosmic-scene::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px dashed rgba(44, 42, 41, 0.12);
+    animation: spin-orbits 30s linear infinite;
+}
+
+/* Halo central (punto de encuentro) */
+.cosmic-scene::after {
+    content: '✦';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.4rem;
+    color: rgba(212, 175, 55, 0.45);
+    animation: pulse-center 4s ease-in-out infinite;
+}
+
+@keyframes pulse-center {
+
+    0%,
+    100% {
+        opacity: 0.3;
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    50% {
+        opacity: 0.9;
+        transform: translate(-50%, -50%) scale(1.4);
+    }
+}
+
+/* Orbe base */
+.cosmic-orb {
+    position: absolute;
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Cinzel', serif;
+    font-size: 2.6rem;
+    cursor: default;
+    user-select: none;
+}
+
+/* LEO — Sol dorado */
+.orb-leo {
+    background: radial-gradient(circle at 35% 35%, #F5D87A, #D4AF37 60%, #A07E1A);
+    color: #fff8e0;
+    box-shadow:
+        0 0 0 10px rgba(212, 175, 55, 0.12),
+        0 0 0 22px rgba(212, 175, 55, 0.06),
+        0 0 50px rgba(212, 175, 55, 0.35);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: orbit-leo 12s linear infinite;
+    will-change: transform;
+}
+
+/* PISCIS — Océano azul */
+.orb-pisces {
+    background: radial-gradient(circle at 35% 35%, #5B7FD4, #1E3A8A 60%, #0D1F5C);
+    color: #c8d8ff;
+    box-shadow:
+        0 0 0 10px rgba(30, 58, 138, 0.12),
+        0 0 0 22px rgba(30, 58, 138, 0.06),
+        0 0 50px rgba(30, 58, 138, 0.35);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    animation: orbit-pisces 12s linear infinite;
+    will-change: transform;
+}
+
+/* Leo va en sentido horario, Piscis antihorario */
+@keyframes orbit-leo {
+    0% {
+        transform: translate(calc(-50% + 160px), -50%);
+    }
+
+    25% {
+        transform: translate(-50%, calc(-50% - 100px));
+    }
+
+    50% {
+        transform: translate(calc(-50% - 160px), -50%);
+    }
+
+    75% {
+        transform: translate(-50%, calc(-50% + 100px));
+    }
+
+    100% {
+        transform: translate(calc(-50% + 160px), -50%);
+    }
+}
+
+@keyframes orbit-pisces {
+    0% {
+        transform: translate(calc(-50% - 160px), -50%);
+    }
+
+    25% {
+        transform: translate(-50%, calc(-50% + 100px));
+    }
+
+    50% {
+        transform: translate(calc(-50% + 160px), -50%);
+    }
+
+    75% {
+        transform: translate(-50%, calc(-50% - 100px));
+    }
+
+    100% {
+        transform: translate(calc(-50% - 160px), -50%);
+    }
+}
+
+/* Partículas flotantes alrededor */
+.cosmic-particle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    will-change: transform, opacity;
+}

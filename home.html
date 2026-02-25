@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Sol y El Océano</title>
+
+    <!-- Tailwind CSS (con configuración de colores cálidos, marinos y dorados) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sand: '#F7F3E8',     /* Fondo arena / papel */
+                        clay: '#D4A373',     /* Tono tierra cálido */
+                        ocean: '#1E3A8A',    /* Azul profundo SOLO para detalles */
+                        sun: '#D4AF37',      /* Dorado */
+                        leaf: '#4A5D23',     /* Verde botánico apagado */
+                        ink: '#2C2A29'       /* Texto oscuro suave */
+                    },
+                    fontFamily: {
+                        mystic: ['Cinzel', 'serif'],
+                        editorial: ['Cormorant Garamond', 'serif'],
+                        body: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Íconos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google Fonts (Fuentes más esotéricas y elegantes) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400&display=swap"
+        rel="stylesheet">
+
+    <!-- Estilos externos -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="selection:bg-ocean selection:text-sand">
+
+
+
+    <!-- Decoración SVG botánica absoluta (Hojas de fondo) -->
+    <div class="fixed top-0 right-0 opacity-10 pointer-events-none z-0 w-64 h-64 mix-blend-multiply">
+        <svg viewBox="0 0 100 100" fill="#4A5D23">
+            <path d="M50,0 C60,20 80,30 100,40 C80,60 60,80 50,100 C40,80 20,60 0,40 C20,30 40,20 50,0 Z"
+                transform="rotate(45 50 50)" />
+        </svg>
+    </div>
+
+    <!-- ==============================================
+         SECCIÓN HERO: COLLAGE INICIAL
+         ============================================== -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 pb-10 overflow-hidden">
+
+        <!-- Texto Gigante de Fondo -->
+        <div
+            class="absolute top-20 left-10 text-[8rem] md:text-[15rem] font-mystic outline-text z-0 select-none pointer-events-none">
+            PISCIS
+        </div>
+
+        <div class="max-w-6xl w-full mx-auto px-6 relative z-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+
+            <!-- Bloque de Texto -->
+            <div class="md:col-span-6 reveal active">
+                <div class="flex items-center gap-4 mb-6">
+                    <i data-lucide="sun" class="w-6 h-6 text-sun"></i>
+                    <span class="w-12 h-[1px] bg-ocean"></span>
+                    <i data-lucide="waves" class="w-6 h-6 text-ocean"></i>
+                </div>
+
+                <h1 class="text-5xl md:text-7xl font-editorial text-ink leading-[0.9] mb-6">
+                    Donde
+                    <span class="italic text-ocean">mi vida</span><br> eres tú.
+                </h1>
+
+                <p class="font-body text-lg text-ink/70 mb-8 max-w-md">
+                    Este detallito está hecho con el alma especialmente para ti, espero lo disfrutes tanto como yo te
+                    disfruto.
+                </p>
+
+
+                <!-- Sello Circular -->
+                <div class="relative w-32 h-32 float-gentle">
+                    <svg viewBox="0 0 100 100" class="w-full h-full stamp-rotate text-sun fill-current">
+                        <path id="curve" fill="transparent"
+                            d="M 50 50 m -40 0 a 40 40 0 1 1 80 0 a 40 40 0 1 1 -80 0" />
+                        <text font-size="10" letter-spacing="3" class="font-mystic uppercase">
+                            <textPath href="#curve">✦ MADRE E HIJA ✦ LEO Y PISCIS </textPath>
+                        </text>
+                    </svg>
+                    <div class="absolute inset-0 flex items-center justify-center text-ocean">
+                        <span class="text-2xl">♓</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloque Visual Collage -->
+            <div class="md:col-span-6 relative h-[60vh] md:h-[80vh]">
+                <!-- Imagen Playa (Arch) -->
+                <div
+                    class="absolute right-0 top-0 w-3/4 h-3/4 photo-arch overflow-hidden z-10 reveal-right delay-200 active">
+                    <img src="imagenes/01 - Portada (home)/piamama.jpeg" alt="Portada"
+                        class="w-full h-full object-cover">
+                </div>
+                <!-- Imagen Plantas (Polaroid superpuesta) -->
+                <div class="absolute left-0 bottom-0 w-5/5 photo-polaroid z-20 reveal-left delay-500 active">
+                    <img src="imagenes/01 - Portada (home)/planta.jpeg" alt="Pexocha." class="w-full h-64 object-cover">
+                    <p class="mt-4 font-editorial italic text-center text-ink/80 text-lg">Pexocha.</p>
+                </div>
+            </div>
+        </div>
+
+        </div>
+    </section>
+
+    <!-- ==============================================
+         SECCIÓN 2: ASTROLOGÍA (Las Cartas)
+         ============================================== -->
+    <section class="py-24 relative z-10">
+        <div class="max-w-5xl mx-auto px-6">
+
+            <div class="text-center mb-16 reveal">
+                <span class="font-mystic text-sun text-sm tracking-[0.3em] uppercase block mb-3">Conexión
+                    Cósmica</span>
+                <h2 class="text-4xl md:text-5xl font-editorial italic text-ocean">El fuego que cuida el agua</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+
+                <!-- CARTA PISCIS (Madre) -->
+                <div class="astral-card p-8 md:p-12 reveal-left flex flex-col items-center text-center group">
+                    <div
+                        class="w-16 h-16 rounded-full border border-ocean flex items-center justify-center mb-6 text-ocean group-hover:bg-ocean group-hover:text-sand transition-colors duration-500">
+                        <span class="text-3xl" style="font-family: serif; font-style: normal;">&#9807;&#xFE0E;</span>
+                    </div>
+                    <h3 class="font-mystic text-2xl text-ink mb-2">Piscis</h3>
+                    <p class="font-editorial italic text-ocean mb-6">La Madre · El Océano · La Intuición</p>
+                    <p class="font-body text-sm text-ink/70 leading-relaxed">
+                        Profunda como el mar en verano. Tu empatía y tu amor nutren todo lo que tocas, al igual que
+                        el agua hace florecer tus plantas. Eres el refugio al que siempre quiero volver.
+                    </p>
+                </div>
+
+                <!-- CARTA LEO (Hija) -->
+                <div
+                    class="astral-card p-8 md:p-12 reveal-right mt-0 md:mt-24 flex flex-col items-center text-center group">
+                    <div
+                        class="w-16 h-16 rounded-full border border-sun flex items-center justify-center mb-6 text-sun group-hover:bg-sun group-hover:text-sand transition-colors duration-500">
+                        <span class="text-3xl" style="font-family: serif; font-style: normal;">&#9804;&#xFE0E;</span>
+                    </div>
+                    <h3 class="font-mystic text-2xl text-ink mb-2">Leo</h3>
+                    <p class="font-editorial italic text-sun mb-6">La Hija · El Sol · La Energía</p>
+                    <p class="font-body text-sm text-ink/70 leading-relaxed">
+                        El fuego que te calienta y la luz que busca verte sonreír. Mi fuerza viene de ti. Un sol que
+                        brilla más fuerte porque sabe que tiene un océano inmenso que lo respalda.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         SECCIÓN 3: NUESTRA MELODÍA (NUEVA SECCIÓN)
+         ============================================== -->
+    <section class="py-24 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+
+            <!-- Audio oculto: preload none = no descarga hasta el primer click -->
+            <audio id="cancion" preload="none" src="audio/Fito Paez -  Mariposa tecknicolor.mp3"></audio>
+
+            <div class="reveal-left relative flex justify-center order-2 md:order-1 mt-10 md:mt-0">
+                <!-- Vinilo clickeable -->
+                <div id="vinilo" onclick="toggleCancion()" title="Reproducir / Pausar"
+                    class="w-64 h-64 md:w-80 md:h-80 rounded-full bg-[#111] relative shadow-[0_20px_50px_rgba(0,0,0,0.3)] flex items-center justify-center border border-gray-800 cursor-pointer transition-shadow hover:shadow-[0_20px_60px_rgba(30,58,138,0.35)]"
+                    style="animation: spin-slow 25s linear infinite; animation-play-state: paused;">
+                    <!-- Surcos del vinilo -->
+                    <div class="absolute inset-2 rounded-full border border-gray-800/50"></div>
+                    <div class="absolute inset-4 rounded-full border border-gray-800/50"></div>
+                    <div class="absolute inset-6 rounded-full border border-gray-800/50"></div>
+                    <div class="absolute inset-10 rounded-full border border-gray-800/50"></div>
+                    <div class="absolute inset-14 rounded-full border border-gray-800/50"></div>
+
+                    <!-- Etiqueta Central -->
+                    <div
+                        class="w-24 h-24 md:w-32 md:h-32 rounded-full bg-sand overflow-hidden border-4 border-ocean relative z-10 shadow-inner flex items-center justify-center">
+                        <i id="vinilo-play" data-lucide="play" class="w-8 h-8 text-ocean"></i>
+                        <i id="vinilo-pause" data-lucide="pause" class="w-8 h-8 text-ocean hidden"></i>
+                    </div>
+
+                    <!-- Agujero central -->
+                    <div class="w-3 h-3 md:w-4 md:h-4 rounded-full bg-[#F7F3E8] absolute z-20 shadow-inner"></div>
+                </div>
+
+                <!-- Nombre de la canción -->
+                <div class="absolute -bottom-10 text-center w-full">
+                    <p id="nombre-cancion" class="font-editorial italic text-ink/50 text-sm">Fito Páez · Mariposa
+                        Tecknicolor</p>
+                </div>
+
+                <!-- Detalles flotantes -->
+                <i data-lucide="music-4"
+                    class="absolute -bottom-4 -right-4 md:-bottom-16 md:-right-10 w-12 h-12 md:w-16 md:h-16 text-sun float-gentle"></i>
+                <i data-lucide="music" class="absolute top-10 -left-6 w-8 h-8 text-ocean float-gentle"
+                    style="animation-delay: 2s;"></i>
+            </div>
+
+            <div class="reveal-right order-1 md:order-2">
+                <span class="font-mystic text-sun text-sm tracking-[0.3em] uppercase block mb-3">La banda
+                    sonora</span>
+                <h2 class="text-4xl md:text-5xl font-editorial italic text-ink mb-6">Nuestra melodía</h2>
+                <p class="font-body text-ink/70 leading-relaxed mb-8">
+                    Porque esta es una canción especial, quiero aprovechar de decirte que eres el color más lindo de mi
+                    mundo, la mujer que me inspira cada día a ser mejor y lo único que no cambiaría ni en mil vidas.<br>
+                    Te amo con toda mi alma, mi mariposa favorita.
+                </p>
+
+                <!-- ── REPRODUCTOR ── -->
+                <div class="space-y-4">
+
+                    <!-- Barra de progreso -->
+                    <div class="w-full">
+                        <input id="barra-progreso" type="range" min="0" max="100" value="0"
+                            oninput="buscarPosicion(this.value)"
+                            class="w-full h-1 rounded-full accent-ocean cursor-pointer"
+                            style="background: linear-gradient(to right, #1E3A8A 0%, #1E3A8A 0%, #D4A373 0%, #D4A373 100%);">
+                        <div class="flex justify-between text-[10px] text-ink/40 font-body mt-1">
+                            <span id="tiempo-actual">0:00</span>
+                            <span id="tiempo-total">--:--</span>
+                        </div>
+                    </div>
+
+                    <!-- Controles principales -->
+                    <div class="flex items-center gap-4">
+                        <!-- Retroceder 10s -->
+                        <button onclick="saltarTiempo(-10)" title="Retroceder 10s"
+                            class="text-ink/50 hover:text-ocean transition-colors">
+                            <i data-lucide="skip-back" class="w-5 h-5"></i>
+                        </button>
+
+                        <!-- Play / Pausa con animación -->
+                        <div class="relative">
+                            <!-- Ondas de animación -->
+                            <div id="onda"
+                                class="absolute inset-0 rounded-full bg-ocean/20 scale-0 opacity-0 pointer-events-none"
+                                style="transition: transform 0.4s ease, opacity 0.4s ease;"></div>
+                            <button id="btn-cancion" onclick="toggleCancion()"
+                                class="relative w-12 h-12 rounded-full border-2 border-ocean text-ocean flex items-center justify-center hover:bg-ocean hover:text-sand transition-colors duration-300 group">
+                                <i id="btn-play" data-lucide="play" class="w-5 h-5"></i>
+                                <i id="btn-pause" data-lucide="pause" class="w-5 h-5 hidden"></i>
+                            </button>
+                        </div>
+
+                        <!-- Adelantar 10s -->
+                        <button onclick="saltarTiempo(10)" title="Adelantar 10s"
+                            class="text-ink/50 hover:text-ocean transition-colors">
+                            <i data-lucide="skip-forward" class="w-5 h-5"></i>
+                        </button>
+
+                        <!-- Volumen -->
+                        <div class="flex items-center gap-2 ml-auto">
+                            <i id="vol-alto" data-lucide="volume-2" class="w-4 h-4 text-ink/50 shrink-0"></i>
+                            <i id="vol-bajo" data-lucide="volume-1" class="w-4 h-4 text-ink/50 shrink-0 hidden"></i>
+                            <i id="vol-mudo" data-lucide="volume-x" class="w-4 h-4 text-ink/50 shrink-0 hidden"></i>
+                            <input id="control-volumen" type="range" min="0" max="100" value="80"
+                                oninput="cambiarVolumen(this.value)"
+                                class="w-20 h-1 rounded-full accent-ocean cursor-pointer">
+                        </div>
+
+                    </div>
+
+                </div>
+    </section>
+
+    <!-- ==============================================
+         SECCIÓN 4: EL JARDÍN DE VERANO (Menú asimétrico)
+         ============================================== -->
+    <section class="py-32 relative overflow-hidden bg-[#F2EFE8] border-y border-clay/20">
+        <!-- Textura de fondo botánica -->
+        <div class="absolute inset-0 opacity-5"
+            style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'M54.627 0l.83.83L60 5.373v5.656l-5.373 5.373-4.545-4.545L45.537 6.32 50.082 1.77 54.627 0zM0 54.627l.83.83L5.373 60h5.656l5.373-5.373-4.545-4.545L6.32 45.537 1.77 50.082 0 54.627z\' fill=\'%234A5D23\' fill-opacity=\'1\' fill-rule=\'evenodd\'/%3E%3C/svg%3E');">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+                <div class="max-w-lg">
+                    <h2 class="text-4xl md:text-6xl font-editorial text-ink mb-4">Los pedacitos <br> de <span
+                            class="text-leaf italic">nuestro jardín</span></h2>
+                    <p class="font-body text-ink/60">Elige un rincón para explorar. Este es un espacio dedicado para tí.
+                    </p>
+                </div>
+                <div class="mt-8 md:mt-0 text-sun">
+                    <i data-lucide="flower-2" class="w-12 h-12 float-gentle"></i>
+                </div>
+            </div>
+
+            <!-- Navegación Rebuscada (Lista en zigzag/desordenada controlada) -->
+            <div class="flex flex-col space-y-16 mt-20 relative">
+
+                <!-- Línea conectora central (solo en desktop) -->
+                <div
+                    class="hidden md:block absolute left-1/2 top-0 bottom-0 w-[1px] bg-gradient-to-b from-transparent via-sun to-transparent transform -translate-x-1/2">
+                </div>
+
+                <!-- Item 1 -->
+                <a href="galeria.html" class="group relative w-full md:w-5/12 ml-auto reveal">
+                    <div class="flex items-center gap-6">
+                        <div class="flex-1 text-right">
+                            <h3 class="font-mystic text-2xl text-ocean group-hover:text-sun transition-colors">
+                                Nuestro Álbum</h3>
+                            <p class="font-editorial text-ink/70 mt-2">Nuestra galería de fotos.</p>
+                        </div>
+                        <div
+                            class="w-24 h-24 rounded-full border-2 border-transparent group-hover:border-sun transition-all duration-500 shadow-lg bg-sand flex items-center justify-center">
+                            <i data-lucide="camera"
+                                class="w-8 h-8 text-ocean group-hover:scale-125 transition-transform duration-500"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Item 2 -->
+                <a href="cartas.html" class="group relative w-full md:w-5/12 mr-auto reveal">
+                    <div class="flex items-center gap-6 flex-row-reverse md:flex-row">
+                        <div
+                            class="w-24 h-24 rounded-full border-2 border-transparent group-hover:border-sun transition-all duration-500 shadow-lg bg-sand flex items-center justify-center">
+                            <i data-lucide="pen-line"
+                                class="w-8 h-8 text-leaf group-hover:scale-125 transition-transform duration-500"></i>
+                        </div>
+                        <div class="flex-1 text-left">
+                            <h3 class="font-mystic text-2xl text-leaf group-hover:text-sun transition-colors">Cartas
+                                para ti</h3>
+                            <p class="font-editorial text-ink/70 mt-2">Mensajitos desde el corazón.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Item 3 -->
+                <a href="semillas.html" class="group relative w-full md:w-5/12 ml-auto reveal">
+                    <div class="flex items-center gap-6">
+                        <div class="flex-1 text-right">
+                            <h3 class="font-mystic text-2xl text-ocean group-hover:text-sun transition-colors">
+                                Cositas que amo</h3>
+                            <p class="font-editorial text-ink/70 mt-2">Los pequeños detalles que amo de ti.</p>
+                        </div>
+                        <div
+                            class="w-24 h-24 rounded-full overflow-hidden border-2 border-transparent group-hover:border-sun transition-all duration-500 shadow-lg bg-sand flex items-center justify-center">
+                            <i data-lucide="sparkles"
+                                class="w-8 h-8 text-sun group-hover:scale-125 transition-transform duration-500"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Item 4 (Planes futuros) -->
+                <a href="eclipses.html" class="group relative w-full md:w-5/12 mr-auto reveal">
+                    <div class="flex items-center gap-6 flex-row-reverse md:flex-row">
+                        <div
+                            class="w-24 h-24 rounded-full border-2 border-transparent group-hover:border-sun transition-all duration-500 shadow-lg bg-sand flex items-center justify-center">
+                            <i data-lucide="sun-moon"
+                                class="w-8 h-8 text-clay group-hover:scale-125 transition-transform duration-500"></i>
+                        </div>
+                        <div class="flex-1 text-left">
+                            <h3 class="font-mystic text-2xl text-clay group-hover:text-ocean transition-colors">
+                                Eclipses de Sol y Luna</h3>
+                            <p class="font-editorial text-ink/70 mt-2">Cómo la calma y empatía de Piscis contiene la
+                                energía y el fuego de Leo.
+                            </p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Item 5 (Anécdotas) -->
+                <a href="cielo.html" class="group relative w-full md:w-5/12 ml-auto reveal">
+                    <div class="flex items-center gap-6">
+                        <div class="flex-1 text-right">
+                            <h3 class="font-mystic text-2xl text-clay group-hover:text-sun transition-colors">
+                                El cielo que te vio nacer</h3>
+                            <p class="font-editorial text-ink/70 mt-2">Así esperaba el mundo el día en que llegaste.</p>
+                        </div>
+                        <div
+                            class="w-24 h-24 rounded-full overflow-hidden border-2 border-transparent group-hover:border-sun transition-all duration-500 shadow-lg bg-sand flex items-center justify-center">
+                            <i data-lucide="shell"
+                                class="w-8 h-8 text-clay group-hover:scale-125 transition-transform duration-500"></i>
+                        </div>
+                    </div>
+                </a>
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         FOOTER
+         ============================================== -->
+    <footer class="py-20 text-center relative z-10">
+        <div class="reveal">
+            <p class="font-mystic text-sun text-lg tracking-widest uppercase mb-4">Para mamá</p>
+            <div class="flex justify-center items-center gap-4 text-ocean">
+                <span class="w-8 h-[1px] bg-clay"></span>
+                <i data-lucide="heart" class="w-4 h-4 fill-clay text-clay"></i>
+                <span class="w-8 h-[1px] bg-clay"></span>
+            </div>
+            <p class="font-editorial italic text-ink/50 mt-6 text-sm">El universo nos hizo familia.</p>
+        </div>
+    </footer>
+
+
+
+    <!-- JavaScript externo -->
+    <script src="script.js"></script>
+
+    <script>
+        const audio = document.getElementById('cancion');
+        const vinilo = document.getElementById('vinilo');
+        const vPlay = document.getElementById('vinilo-play');
+        const vPause = document.getElementById('vinilo-pause');
+        const bPlay = document.getElementById('btn-play');
+        const bPause = document.getElementById('btn-pause');
+        const barra = document.getElementById('barra-progreso');
+        const tiempoAct = document.getElementById('tiempo-actual');
+        const tiempoTot = document.getElementById('tiempo-total');
+        const onda = document.getElementById('onda');
+        const volAlto = document.getElementById('vol-alto');
+        const volBajo = document.getElementById('vol-bajo');
+        const volMudo = document.getElementById('vol-mudo');
+        let playing = false;
+
+        audio.volume = 0.8;
+
+        function fmt(s) {
+            if (isNaN(s)) return '--:--';
+            return Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+        }
+
+        function setIconos(reproduciendo) {
+            vPlay.classList.toggle('hidden', reproduciendo);
+            vPause.classList.toggle('hidden', !reproduciendo);
+            bPlay.classList.toggle('hidden', reproduciendo);
+            bPause.classList.toggle('hidden', !reproduciendo);
+        }
+
+        function toggleCancion() {
+            // Animación de onda
+            onda.style.transform = 'scale(0)';
+            onda.style.opacity = '0';
+            void onda.offsetWidth;
+            onda.style.transition = 'transform 0.45s ease, opacity 0.45s ease';
+            onda.style.transform = 'scale(2.8)';
+            onda.style.opacity = '0.6';
+            setTimeout(() => { onda.style.opacity = '0'; }, 300);
+
+            if (!playing) {
+                audio.play();
+                playing = true;
+                vinilo.style.animationPlayState = 'running';
+            } else {
+                audio.pause();
+                playing = false;
+                vinilo.style.animationPlayState = 'paused';
+            }
+            setIconos(playing);
+        }
+
+        function saltarTiempo(seg) {
+            audio.currentTime = Math.min(Math.max(0, audio.currentTime + seg), audio.duration || 0);
+        }
+
+        function buscarPosicion(val) {
+            if (audio.duration) audio.currentTime = (val / 100) * audio.duration;
+        }
+
+        function cambiarVolumen(val) {
+            audio.volume = val / 100;
+            volAlto.classList.add('hidden');
+            volBajo.classList.add('hidden');
+            volMudo.classList.add('hidden');
+            if (val == 0) volMudo.classList.remove('hidden');
+            else if (val < 50) volBajo.classList.remove('hidden');
+            else volAlto.classList.remove('hidden');
+        }
+
+        audio.addEventListener('timeupdate', () => {
+            if (audio.duration) {
+                const pct = (audio.currentTime / audio.duration) * 100;
+                barra.value = pct;
+                barra.style.background = `linear-gradient(to right, #1E3A8A ${pct}%, #D4A373 ${pct}%)`;
+            }
+            tiempoAct.textContent = fmt(audio.currentTime);
+        });
+
+        audio.addEventListener('loadedmetadata', () => {
+            tiempoTot.textContent = fmt(audio.duration);
+        });
+
+        audio.addEventListener('ended', () => {
+            playing = false;
+            vinilo.style.animationPlayState = 'paused';
+            setIconos(false);
+            barra.value = 0;
+            barra.style.background = 'linear-gradient(to right, #1E3A8A 0%, #D4A373 0%)';
+            tiempoAct.textContent = '0:00';
+        });
+    </script>
+</body>
+
+</html>
